@@ -1,0 +1,18 @@
+,value
+Strategies tried,126.0000
+Effective number of trials,83.0031
+Best Sharpe ratio,0.6812
+Median Sharpe ratio,0.3699
+Buy and hold Sharpe ratio,0.4922
+Naive p-value of the best,0.0001
+Sharpe ratio expected from luck,0.5765
+Deflated Sharpe ratio,0.7194
+Probability of overfitting,0.3134
+"Reality Check p-value, vs cash",0.0345
+"SPA p-value, vs cash",0.0010
+"Reality Check p-value, vs buy and hold",0.9645
+"SPA p-value, vs buy and hold",1.0000
+"Reality Check p-value, same volatility",0.7266
+"SPA p-value, same volatility",0.5377
+Walk-forward Sharpe ratio,0.0704
+"Buy and hold, same years",0.4429
